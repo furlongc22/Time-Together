@@ -3,45 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Until I See You Again ❤️</title>
+    <title>Our Time Together ❤️</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <main class="container">
-      <h1>Until I See You Again ❤️</h1>
-      <div class="journey" aria-hidden="true">
-        <div class="track left-track">
-          <div class="flag">🇺🇸</div>
-          <div class="line">
-            <div class="line-dotted"></div>
-            <div class="line-solid" id="line-left-solid"></div>
-            <div class="endpoint" id="endpoint-left" aria-hidden="true"></div>
-            <div class="plane" id="plane-left">
-              <span class="plane-emoji">✈️</span>
-              <span class="plane-label">Connor</span>
-            </div>
-          </div>
-        </div>
+      <h1>Our Time Together ❤️</h1>
+      
 
-        <div class="home" aria-hidden="true">🏠</div>
-
-        <div class="track right-track">
-          <div class="flag">🇨🇭</div>
-          <div class="line">
-            <div class="line-dotted"></div>
-            <div class="line-solid" id="line-right-solid"></div>
-            <div class="endpoint" id="endpoint-right" aria-hidden="true"></div>
-            <div class="plane" id="plane-right">
-              <span class="plane-emoji">✈️</span>
-              <span class="plane-label">Samantha</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div id="arrival-message" class="arrival-message" aria-live="polite">Welcome home Samantha!</div>
 
       <section class="countdown" aria-label="Countdown timer">
+        <div class="time-box">
+          <span class="number" id="months">00</span>
+          <span class="label">Months</span>
+        </div>
         <div class="time-box">
           <span class="number" id="days">00</span>
           <span class="label">Days</span>
@@ -65,14 +40,14 @@
           <h2>Our Memories</h2>
           <div style="display:flex;gap:8px;align-items:center">
             <button id="toggle-media-btn" type="button" class="memory-button" hidden>Show photo</button>
-            <button id="next-memory-btn" type="button" class="memory-button">Next</button>
+            <button id="next-memory-btn" type="button" class="memory-button" hidden>Next</button>
           </div>
         </div>
         <p id="memory-date-label" class="memory-date-label">Memory date</p>
         <div class="memory-spot">
-          <img id="memory-image" class="memory-image" src="" alt="Memory photo" hidden />
+          <img id="memory-image" class="memory-image" alt="Memory photo" hidden />
           <div class="memory-fallback" id="memory-fallback">
-            <p>Your photo, quote, or letter goes here.</p>
+            <p>Sorry, it's broken :(</p>
           </div>
         </div>
         <p id="memory-caption" class="memory-caption">A memory will appear here</p>
